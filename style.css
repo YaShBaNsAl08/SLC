@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #f5f7fb;
+}
+
+.container {
+    width: 350px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 16px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, .08);
+}
+
+.skeleton {
+    position: relative;
+    overflow: hidden;
+    background: #e5e7eb;
+}
+
+.skeleton::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, .6),
+            transparent);
+    animation: shimmer 1.2s infinite;
+}
+
+@keyframes shimmer {
+    100% {
+        left: 100%;
+    }
+}
+
+.image {
+    height: 140px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.title {
+    height: 18px;
+    width: 70%;
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+
+.text {
+    height: 14px;
+    width: 100%;
+    border-radius: 6px;
+    margin-bottom: 8px;
+}
+
+.text:last-child {
+    width: 80%;
+}
+
+.hidden {
+    display: none;
+}
+
+.real-content img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.real-content h3 {
+    margin-bottom: 8px;
+}
+
+.real-content p {
+    color: #666;
+    font-size: 14px;
+    line-height: 1.5;
+}
